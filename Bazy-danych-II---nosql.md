@@ -1,6 +1,10 @@
 ### Warunki Zaliczenia 
  projekt zaliczeniowy oraz prezentacja
 
+### organizacja pracy
+
+Wykorzystywane będzie środowisko kontenerowe [Docker](https://docker-curriculum.com/)
+
 ### Plan prac
 1. Powtórzenie podstawowych zagadnień 
 2. SQL - ćwiczenia 
