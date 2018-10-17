@@ -1,8 +1,11 @@
-Stwórz migracje danych odnośnie zamówień z bazy Adventure Works do bazy Mongodb
+### Warunki Zaliczenia 
+ projekt zaliczeniowy oraz prezentacja
 
-1. Zainstaluj bazę danych marianadb (z repozytoriów)
-2. Dodaj bazę danych o nazwię adventureworks oraz dodaj do niego użytkownika
-3. Zaimportuj do tej bazy mysql-ową wersję Adventure Works [[link](https://sourceforge.net/projects/awmysql/)]
-4. Napisz zapytanie, które zwróci wszystkei zamówienia
-5. Stwórz bazę danych w mongodb z kolekcjami faktury i załaduj je tamże (jaki model wybierzesz? )
-
+### Plan prac
+1. Powtórzenie podstawowych zagadnień 
+2. SQL - ćwiczenia 
+3. Bazy dokumentowe I -[[Bazy-Dokumentowe-I---model-danych]]
+4. Bazy dokumentowe II - Query by example
+5. Wyszukiwanie Pełnotekstowe
+6. Bazy grafowe
+7. Bazy klucz-wartość
