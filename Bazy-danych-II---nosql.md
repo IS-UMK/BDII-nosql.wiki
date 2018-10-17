@@ -4,7 +4,7 @@
 ### Plan prac
 1. Powtórzenie podstawowych zagadnień 
 2. SQL - ćwiczenia 
-3. Bazy dokumentowe I -[[Bazy-Dokumentowe-I---model-danych]]
+3. Bazy dokumentowe I -[[Bazy-Dokumentowe---model-danych]]
 4. Bazy dokumentowe II - Query by example
 5. Wyszukiwanie Pełnotekstowe
 6. Bazy grafowe
